@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e4f4a">
+<meta name="description" content="NusaStat — Statistik Indonesia: jumlah penduduk, ekonomi, ketenagakerjaan, kesehatan, pendidikan, dan perbandingan provinsi, dari data resmi BPS.">
+<title>NusaStat — Statistik Indonesia</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#app">Lewati ke konten utama</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/" aria-label="NusaStat — beranda">
+      <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect width="34" height="34" rx="8" fill="#0e4f4a"></rect>
+        <path d="M8 22 L13 13 L17 18 L21 10 L26 22" fill="none" stroke="#e9a13b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        <circle cx="8" cy="22" r="1.8" fill="#ffffff"></circle>
+        <circle cx="26" cy="22" r="1.8" fill="#ffffff"></circle>
+      </svg>
+      <span class="brand-name">NusaStat</span>
+      <span class="brand-sub">Statistik Indonesia</span>
+    </a>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu navigasi">☰</button>
+    <nav id="main-nav" aria-label="Navigasi utama">
+      <a href="#/">Ringkasan</a>
+      <a href="#/penduduk">Penduduk</a>
+      <a href="#/ekonomi">Ekonomi</a>
+      <a href="#/kerja">Ketenagakerjaan</a>
+      <a href="#/sehat">Kesehatan</a>
+      <a href="#/didik">Pendidikan</a>
+      <a href="#/provinsi">Provinsi</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>NusaStat</strong> adalah situs statistik independen berbahasa Indonesia. Situs ini bukan situs resmi pemerintah dan tidak berafiliasi dengan Badan Pusat Statistik.</p>
+    <p>Angka-angka di situs ini berasal dari rilis resmi Badan Pusat Statistik (BPS, bps.go.id), Survei Status Gizi Indonesia (Kemenkes), dan BPJS Kesehatan. Setiap angka mencantumkan sumber dan tahun rujukannya; angka dibulatkan untuk keterbacaan.</p>
+    <p>Metodologi: angka yang ditandai “dihitung” berasal dari perhitungan langsung atas angka resmi di atas. Tidak ada data yang diambil dari internet saat situs dibuka — semua berkas tersimpan di situs ini.</p>
+    <p>© <span id="foot-year">2026</span> NusaStat. Data: BPS, Kemenkes, BPJS Kesehatan.</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+<script src="js/router.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
